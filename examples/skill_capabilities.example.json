@@ -1,0 +1,16 @@
+{
+  "skill_id": "asana",
+  "capabilities": [
+    {
+      "name": "external_account_write",
+      "sensitivity": "medium",
+      "rationale": "Creates or updates tasks in an external SaaS."
+    },
+    {
+      "name": "credential_access",
+      "sensitivity": "high",
+      "rationale": "Uses OAuth token or API credential."
+    }
+  ]
+}
+

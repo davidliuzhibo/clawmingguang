@@ -1,0 +1,14 @@
+{
+  "skill_id": "asana",
+  "allowed_domains": [
+    "app.asana.com",
+    "github.com"
+  ],
+  "writable_roots": [
+    "data/marketplace/asana",
+    "runtime/asana"
+  ],
+  "shell_exec_allowed": false,
+  "credential_access_allowed": true
+}
+

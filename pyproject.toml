@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clawmingguang"
+version = "0.1.0"
+description = "Skill security armor for OpenClaw and ServerClaw"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "David Liu"}]
+keywords = ["openclaw", "serverclaw", "skills", "security", "hooks", "sandbox"]
+dependencies = []
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Security",
+  "Topic :: Software Development :: Libraries"
+]
+
+[project.urls]
+Homepage = "https://github.com/davidliuzhibo/clawmingguang"
+Repository = "https://github.com/davidliuzhibo/clawmingguang"
+Issues = "https://github.com/davidliuzhibo/clawmingguang/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

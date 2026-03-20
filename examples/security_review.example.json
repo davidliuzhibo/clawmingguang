@@ -1,0 +1,19 @@
+{
+  "skill_id": "power-skills",
+  "risk_level": "medium",
+  "risk_score": 0.67,
+  "findings": [
+    "Declares shell_exec capability",
+    "Touches external account APIs"
+  ],
+  "permission_scope": [
+    "shell_exec",
+    "external_account_write"
+  ],
+  "advisory_sources": [
+    "metadata",
+    "static_scan",
+    "operator_policy"
+  ]
+}
+
