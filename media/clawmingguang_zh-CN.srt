@@ -4,7 +4,7 @@
 
 2
 00:00:05,500 --> 00:00:12,500
-龙虾明光甲，ClawMingGuang，是给 OpenClaw 和 ServerClaw 准备的 skills 安全护甲。
+龙虾明光铠，ClawMingGuang，是给 OpenClaw 和 ServerClaw 准备的 skills 安全护甲。
 
 3
 00:00:12,500 --> 00:00:21,000
@@ -25,3 +25,4 @@
 7
 00:00:46,000 --> 00:00:50,000
 项目名是 ClawMingGuang。在 GitHub 搜索 ClawMingGuang，就能找到我。
+

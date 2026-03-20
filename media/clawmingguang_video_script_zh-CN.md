@@ -1,4 +1,4 @@
-# ClawMingGuang 视频脚本
+﻿# ClawMingGuang 视频脚本
 
 时长建议：50 秒  
 比例：9:16  
@@ -8,7 +8,7 @@
 
 每天都可能装很多 skills，真正的风险不是装不上，而是装错了。
 
-龙虾明光甲，ClawMingGuang，是给 OpenClaw 和 ServerClaw 准备的 skills 安全护甲。
+龙虾明光铠，ClawMingGuang，是给 OpenClaw 和 ServerClaw 准备的 skills 安全护甲。
 
 它不把安全边界只放在提示词里，而是把控制点放到安装前、启用前、运行时和执行后。
 
@@ -20,4 +20,5 @@
 
 项目名是 ClawMingGuang。
 在 GitHub 搜索 ClawMingGuang，就能找到我。
+
 

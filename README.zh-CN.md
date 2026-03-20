@@ -1,9 +1,9 @@
-# ClawMingGuang / 龙虾明光甲
+﻿# ClawMingGuang / 龙虾明光铠
 
 给 OpenClaw 和 ServerClaw 的技能安全护甲。
 
 `ClawMingGuang` 是项目名。  
-`龙虾明光甲` 是中文传播名。
+`龙虾明光铠` 是中文传播名。
 
 这个仓库聚焦一条可执行的技能安全链：
 
@@ -64,3 +64,4 @@ ClawMingGuang 把提示词视为辅助约束，而不是最终边界。
 - [OpenMist](https://github.com/mistprismlabs/open-mist)
 - [OpenClaw](https://github.com/openclaw/openclaw)
 - [ClawHub Skill Vetter](https://clawhub.ai/spclaudehome/skill-vetter)
+

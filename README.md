@@ -1,9 +1,9 @@
-# ClawMingGuang
+﻿# ClawMingGuang
 
 Skill security armor for OpenClaw and ServerClaw.
 
 `ClawMingGuang` is the project name.  
-`龙虾明光甲` is the Chinese brand name.
+`龙虾明光铠` is the Chinese brand name.
 
 This repository packages a practical security chain for skills:
 
@@ -64,3 +64,4 @@ The project assumes:
 - [OpenMist](https://github.com/mistprismlabs/open-mist)
 - [OpenClaw](https://github.com/openclaw/openclaw)
 - [ClawHub Skill Vetter](https://clawhub.ai/spclaudehome/skill-vetter)
+
